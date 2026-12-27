@@ -1,9 +1,4 @@
 ## Dylan M
-I'm a computer engineering student based in the US.
-My interests primarily include computer vision, embedded systems, FPGA, and medical devices.
-I'm currently learning controls.
-The languages I use most often are C++ and Python.
-Feel free to reach out.
 
 <!--
 **DylanM5/DylanM5** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
